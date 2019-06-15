@@ -1,6 +1,8 @@
 ## Example
-`var doc = new DocumentationFilter("documentation-filter.xml", Environment.CurrentDirectory + "/documentation-filter.dll");
-doc.MoveOnlyPublics();`
+```c#
+var doc = new DocumentationFilter("documentation-filter.xml", Environment.CurrentDirectory + "/documentation-filter.dll");
+doc.MoveOnlyPublics();
+```
 
 ## Documentation
 
